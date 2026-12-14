@@ -1,12 +1,12 @@
 # MINOR PROJECT REPORT
 ## Text-to-Speech Desktop App
 
-**Student Name:** __________________________  
-**Roll Number:** __________________________  
-**College:** _______________________________  
-**Department:** ____________________________  
-**Project Guide:** _________________________  
-**Academic Session:** ______________________
+**Student Name:** ____________Anusree Bhattacharya______________  
+**Roll Number:** ___________73 in college_______________  
+**College:** ___________________Netaji subhas_engeering college__________  
+**Department:** _______________information Technology_____________  
+**Project Guide:** ____________tevhglobal_____________  
+**Academic Session:** __________2026-2027____________
 
 ## 1. Abstract
 The Text-to-Speech Desktop App is a Python-based desktop application that converts text entered by a user into audible speech. It provides a graphical interface built with Tkinter. Users can select a voice, adjust speech speed and volume, play the generated speech, pause or resume playback, stop playback, and save the result as an MP3 file.
